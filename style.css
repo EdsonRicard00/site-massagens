@@ -1,0 +1,201 @@
+/* --- VARIÁVEIS DE COR E ESTILO --- */
+:root {
+    --bg-dark: #0f172a; /* Azul muito escuro e sofisticado */
+    --gold-accent: #d4af37; /* Dourado para conversão e luxo */
+    --gold-hover: #b5952f;
+    --text-main: #f8fafc;
+    --text-muted: #cbd5e1;
+    --glass-bg: rgba(255, 255, 255, 0.05); /* Fundo transparente do vidro */
+    --glass-border: rgba(255, 255, 255, 0.1);
+}
+
+/* --- RESET BÁSICO --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--bg-dark);
+    color: var(--text-main);
+    min-height: 100vh;
+    position: relative;
+    overflow-x: hidden;
+}
+
+/* Tipografia Elegante para Títulos */
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    color: var(--gold-accent);
+}
+
+/* --- EFEITOS DE FUNDO PARA O VIDRO DESTACAR --- */
+/* Círculos coloridos desfocados no fundo para criar contraste com o vidro */
+.background-shape {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(100px);
+    z-index: -1; /* Fica atrás de tudo */
+}
+.shape-1 {
+    width: 400px;
+    height: 400px;
+    background: rgba(212, 175, 55, 0.15); /* Reflexo dourado */
+    top: -100px;
+    left: -100px;
+}
+.shape-2 {
+    width: 500px;
+    height: 500px;
+    background: rgba(56, 189, 248, 0.1); /* Reflexo azul suave */
+    bottom: -100px;
+    right: -100px;
+}
+
+/* --- CABEÇALHO --- */
+.glass-header {
+    text-align: center;
+    padding: 3rem 1rem;
+    background: var(--glass-bg);
+    backdrop-filter: blur(15px);
+    border-bottom: 1px solid var(--glass-border);
+    margin-bottom: 3rem;
+}
+.glass-header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+/* --- CONTAINER E GRID --- */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+.modalities {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-bottom: 4rem;
+}
+
+/* --- ESTILO DOS CARTÕES DE VIDRO (GLASSMORPHISM) --- */
+.glass-card {
+    background: var(--glass-bg);
+    backdrop-filter: blur(20px); /* O segredo do vidro transparente! */
+    -webkit-backdrop-filter: blur(20px); /* Suporte para Safari */
+    border: 1px solid var(--glass-border);
+    border-radius: 20px;
+    padding: 2.5rem;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+/* Efeito ao passar o mouse: o cartão sobe levemente */
+.glass-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 40px 0 rgba(212, 175, 55, 0.15);
+    border: 1px solid rgba(212, 175, 55, 0.3);
+}
+
+.glass-card h2 {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+}
+
+.focus {
+    color: var(--text-muted);
+    font-weight: 400;
+    margin-bottom: 1rem;
+    font-size: 0.95rem;
+}
+
+.glass-card p {
+    font-size: 0.9rem;
+    line-height: 1.6;
+    margin-bottom: 2rem;
+}
+
+/* --- BOTÕES DE ALTA CONVERSÃO --- */
+.btn-buy {
+    background-color: var(--gold-accent);
+    color: #000; /* Texto preto gera alto contraste e legibilidade no botão dourado */
+    border: none;
+    padding: 1rem 1.5rem;
+    border-radius: 50px; /* Bordas arredondadas são mais amigáveis e modernas */
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+    width: 100%;
+    margin-top: auto;
+}
+
+.btn-buy:hover {
+    background-color: var(--gold-hover);
+    transform: scale(1.05); /* Pequeno pulo para convidar ao clique */
+}
+
+/* --- SEÇÃO DE PREÇO --- */
+.pricing {
+    margin-bottom: 5rem;
+    padding: 4rem 2rem;
+}
+.center-text {
+    text-align: center;
+}
+.price-tag {
+    font-size: 4rem;
+    font-family: 'Playfair Display', serif;
+    color: var(--text-main);
+    margin: 1.5rem 0;
+    font-weight: 700;
+}
+.per-session {
+    font-size: 1.2rem;
+    color: var(--text-muted);
+    font-family: 'Poppins', sans-serif;
+}
+.btn-large {
+    max-width: 400px;
+    font-size: 1.2rem;
+    padding: 1.2rem;
+}
+/* --- BOTÃO FLUTUANTE DO WHATSAPP --- */
+
+.whatsapp-float {
+    position: fixed; /* Essa é a propriedade que faz o elemento flutuar na tela */
+    bottom: 30px; /* Distância de 30 pixels da parte de baixo da tela */
+    right: 30px; /* Distância de 30 pixels da parte direita da tela */
+    background-color: #25d366; /* A cor verde oficial da marca WhatsApp */
+    width: 60px; /* Largura do botão */
+    height: 60px; /* Altura do botão */
+    border-radius: 50%; /* Transforma o quadrado em um círculo perfeito */
+    display: flex; /* Usamos flexbox para centralizar o ícone dentro do círculo */
+    align-items: center; /* Centraliza verticalmente */
+    justify-content: center; /* Centraliza horizontalmente */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3); /* Sombra elegante, mantendo a vibe moderna */
+    z-index: 9999; /* Garante que o botão fique na frente de todas as outras estruturas do site */
+    transition: transform 0.3s ease, background-color 0.3s ease; /* Prepara a animação suave para o hover */
+}
+
+/* Tamanho do ícone dentro do botão */
+.whatsapp-icon {
+    width: 35px;
+    height: 35px;
+}
+
+/* Efeito quando o cliente passa o mouse por cima do botão */
+.whatsapp-float:hover {
+    background-color: #1ebe57; /* Um tom de verde ligeiramente mais escuro */
+    transform: scale(1.1); /* O botão cresce 10%, chamando a atenção para o clique */
+    box-shadow: 0 6px 20px rgba(37, 211, 102, 0.4); /* A sombra fica da cor do WhatsApp */
+}

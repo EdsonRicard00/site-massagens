@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Massoterapia Premium | Relaxe e Renove-se</title>
+    <!-- Ligando o nosso arquivo de estilo CSS -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Importando uma fonte elegante do Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Fundo animado/elegante para destacar o efeito de vidro -->
+    <div class="background-shape shape-1"></div>
+    <div class="background-shape shape-2"></div>
+
+    <header class="glass-header">
+        <h1>Essência Premium</h1>
+        <p>A arte do bem-estar e da renovação profunda.</p>
+    </header>
+
+    <main class="container">
+        <!-- Seção de Apresentação das Modalidades -->
+        <section class="modalities">
+            
+            <!-- Cartão 1: Relaxante -->
+            <div class="glass-card">
+                <h2>Relaxante</h2>
+                <h4 class="focus">Foco: Redução de estresse e bem-estar</h4>
+                <p><strong>Ideal para:</strong> Quem tem rotina agitada e mente cansada.</p>
+                <button class="btn-buy" onclick="iniciarAgendamento('Relaxante')">Agendar Sessão</button>
+            </div>
+
+            <!-- Cartão 2: Terapêutica -->
+            <div class="glass-card">
+                <h2>Terapêutica</h2>
+                <h4 class="focus">Foco: Alívio de dores e pontos de tensão</h4>
+                <p><strong>Ideal para:</strong> Atletas, praticantes de musculação e má postura.</p>
+                <button class="btn-buy" onclick="iniciarAgendamento('Terapêutica')">Agendar Sessão</button>
+            </div>
+
+            <!-- Cartão 3: Tântrica -->
+            <div class="glass-card">
+                <h2>Tântrica</h2>
+                <h4 class="focus">Foco: Sensibilidade e energia vital</h4>
+                <p><strong>Ideal para:</strong> Desbloqueio emocional e conexão corporal.</p>
+                <button class="btn-buy" onclick="iniciarAgendamento('Tântrica')">Agendar Sessão</button>
+            </div>
+
+        </section>
+
+        <!-- Seção de Preço (Ancoragem de Valor) -->
+        <section class="pricing glass-card center-text">
+            <h3>Experiência de Alto Nível</h3>
+            <p>Invista no seu corpo e na sua mente.</p>
+            <div class="price-tag">R$ 159,99 <span class="per-session">/ sessão</span></div>
+            <button class="btn-buy btn-large" onclick="iniciarAgendamento('Qualquer Modalidade')">Garantir Meu Horário</button>
+        </section>
+    </main>
+
+    <!-- Ligando o nosso arquivo de scripts JS -->
+    <!-- INÍCIO DO BOTÃO FLUTUANTE DO WHATSAPP -->
+    <!-- O link abaixo usa a API oficial. Substitua o número 5511999999999 pelo seu número real -->
+    <a href="https://wa.me/5511999999999?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20as%20massagens." 
+    class="whatsapp-float" 
+    target="_blank" 
+    rel="noopener noreferrer"
+    title="Fale comigo no WhatsApp">
+        
+        <!-- Este é o código do ícone do WhatsApp (formato SVG, que é leve e não perde qualidade) -->
+        <svg viewBox="0 0 32 32" class="whatsapp-icon" xmlns="http://www.w3.org/2000/svg">
+            <path d="M16.002 2.052c-7.706 0-13.956 6.248-13.956 13.954 0 2.458.636 4.858 1.848 6.974l-1.97 7.198 7.362-1.932c2.046 1.11 4.364 1.696 6.716 1.696 7.706 0 13.956-6.248 13.956-13.956 0-7.706-6.25-13.954-13.956-13.954zM16.002 27.536c-2.072 0-4.108-.558-5.882-1.612l-.42-.248-4.372 1.148 1.166-4.262-.272-.434c-1.162-1.84-1.776-3.966-1.776-6.172 0-6.406 5.212-11.616 11.616-11.616 6.404 0 11.616 5.21 11.616 11.616s-5.212 11.616-11.616 11.616zm6.368-8.694c-.35-.176-2.066-1.02-2.386-1.136-.32-.118-.554-.176-.788.176-.234.352-.904 1.136-1.108 1.37-.204.234-.41.264-.76.088-3.082-1.544-4.52-3.414-5.234-4.636-.21-.358.204-.336.544-.998.116-.234.058-.438-.03-.614-.088-.176-.788-1.9-1.08-2.604-.284-.684-.576-.592-.788-.602-.204-.01-.438-.01-.672-.01-.234 0-.614.088-.934.438-.32.352-1.226 1.198-1.226 2.922s1.256 3.39 1.43 3.626c.176.234 2.474 3.774 5.992 5.292 2.378 1.024 3.238 1.086 4.298.922 1.218-.188 3.526-1.442 4.02-2.836.496-1.394.496-2.588.35-2.836-.144-.25-.524-.396-.874-.572z" fill="#ffffff"/>
+        </svg>
+    </a>
+    <!-- FIM DO BOTÃO FLUTUANTE DO WHATSAPP -->
+    <script src="script.js"></script>
+    
+</body>
+</html>
