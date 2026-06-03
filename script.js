@@ -20,18 +20,16 @@ document.addEventListener('DOMContentLoaded', () => {
 
 });
 
-/**
- * Função responsável por capturar o clique no botão de agendamento.
- * Na prática, aqui poderíamos redirecionar o cliente para um link do WhatsApp.
- * 
- * @param {string} modalidade - O nome do serviço que o cliente clicou
- */
 function iniciarAgendamento(modalidade) {
-    // Exibe um alerta dinâmico na tela do cliente.
-    // Dica de UX: Mensagens personalizadas aumentam a conexão com o usuário.
-    alert(`Excelente escolha! Você está a um passo de agendar a sua sessão de Massagem ${modalidade}. O valor do investimento é R$ 159,99.`);
+    // Número do seu amigo (coloque o dele aqui)
+    const telefone = "5511999999999"; 
     
-    // EXEMPLO DE COMO DIRECIONAR PARA O WHATSAPP (comentado):
-    // const mensagem = encodeURIComponent(`Olá, gostaria de agendar uma Massagem ${modalidade}.`);
-    // window.open(`https://wa.me/5511999999999?text=${mensagem}`, '_blank');
+    // Monta a mensagem personalizada
+    const texto = `Olá! Gostaria de agendar uma sessão de massagem: ${modalidade}. Pode me passar os horários disponíveis?`;
+    
+    // Codifica para a URL (para tratar espaços e acentos)
+    const url = `https://wa.me/${telefone}?text=${encodeURIComponent(texto)}`;
+    
+    // Abre em uma nova aba
+    window.open(url, '_blank');
 }
